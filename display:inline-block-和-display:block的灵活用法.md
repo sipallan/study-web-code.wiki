@@ -1,3 +1,3 @@
-父元素使用dipsplay:inline-block 子元素使用display:block 
-若在父元素中规定长度和宽度
-则子元素将完全继承父元素的长度和宽度
+父元素使用dipsplay:inline-block,子元素使用display:block 
+若在父元素中规定高度和宽度
+则子元素将完全继承父元素的高度和宽度
