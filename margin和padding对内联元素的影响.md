@@ -1,4 +1,4 @@
-###padding对内联元素的影响
+### padding对内联元素的影响
 
 * padding-left和padding-right，分别是上部和下部的背景颜色移动，不同浏览器出现怪异的识别面积，原因未知
 
