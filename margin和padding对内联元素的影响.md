@@ -6,6 +6,8 @@
 
 （注释：background-color对内联元素是无效的，但如果设置了padding-left和padding-right背景颜色就会出现）
 
+### margin对内联元素的影响
+
 * margin-left和margin-right，有位置移动，但是是上下移动，原因未知
 
 * margin-top和margin-bottom，没有任何效果
